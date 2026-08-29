@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="KisanDirect connects verified Indian farmers with buyers for fresher produce and fairer prices.">
+  <title>KisanDirect | Farm to fork, without the middleman</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav shell" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="KisanDirect home"><span class="brand-mark"><i class="fa-solid fa-wheat-awn"></i></span><span>Kisan<span>Direct</span></span></a>
+      <button class="icon-button menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+      <div class="nav-menu">
+        <a href="#marketplace">Marketplace</a><a href="#how-it-works">How it works</a><a href="#rewards">Rewards</a><a href="#stories">Stories</a>
+      </div>
+      <div class="nav-actions"><button class="icon-button" type="button" data-action="favorites" aria-label="View saved crops"><i class="fa-regular fa-heart"></i><span class="count favorites-count">0</span></button><button class="icon-button" type="button" data-action="cart" aria-label="View basket"><i class="fa-solid fa-basket-shopping"></i><span class="count cart-count">0</span></button><button class="button button-dark" type="button" data-modal="farmer">Join marketplace <i class="fa-solid fa-arrow-up-right-from-square"></i></button></div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero shell">
+      <div class="hero-copy reveal"><p class="eyebrow"><span class="pulse-dot"></span> The fairer way to buy fresh</p><h1>Good food starts with a <em>good connection.</em></h1><p class="hero-lead">Meet the people behind your produce. Source directly from verified farms, see honest prices, and make every order count.</p><div class="hero-actions"><button class="button button-green" type="button" data-modal="buyer">Shop fresh harvests <i class="fa-solid fa-arrow-right"></i></button><a class="text-link" href="#how-it-works">See how it works <i class="fa-solid fa-chevron-down"></i></a></div><div class="trust-row"><div class="avatar-stack"><span>RK</span><span>AS</span><span>MP</span><span>+8k</span></div><p><strong>8,000+</strong> people are buying direct</p></div></div>
+      <div class="hero-art reveal"><div class="sun"></div><div class="hero-photo"><div class="photo-label"><span class="live-dot"></span> Live from Nashik</div></div><div class="price-note"><span class="note-icon"><i class="fa-solid fa-indian-rupee-sign"></i></span><div><strong>Fair prices</strong><small>Farmers keep more of what they earn</small></div></div><div class="leaf leaf-one">✦</div><div class="leaf leaf-two">✦</div></div>
+    </section>
+
+    <section class="impact-strip"><div class="shell impact-grid"><div><strong>50k+</strong><span>tonnes traded</span></div><div><strong>2,400</strong><span>verified farmers</span></div><div><strong>18</strong><span>states connected</span></div><div><strong>4.9/5</strong><span>community rating</span></div><div class="impact-message"><i class="fa-solid fa-shield-heart"></i><span>Every order supports<br><strong>better farming</strong></span></div></div></section>
+
+    <section class="marketplace shell section" id="marketplace"><div class="section-heading split-heading"><div><p class="eyebrow">This week’s harvest</p><h2>Picked with care.<br><em>Priced fairly.</em></h2></div><div class="heading-side"><p>Fresh listings from farms we know and trust. New harvests arrive every morning.</p><button class="text-link" type="button" data-action="view-all">View all crops <i class="fa-solid fa-arrow-right"></i></button></div></div><div class="market-tools"><div class="search-box"><i class="fa-solid fa-magnifying-glass"></i><input id="crop-search" type="search" placeholder="Search crops, farmers or places" aria-label="Search crops"></div><div class="filter-tabs" role="group" aria-label="Filter crops"><button class="filter-tab active" type="button" data-filter="all">All harvests</button><button class="filter-tab" type="button" data-filter="vegetables">Vegetables</button><button class="filter-tab" type="button" data-filter="grains">Grains</button><button class="filter-tab" type="button" data-filter="fruits">Fruits</button></div></div><div class="crop-grid" id="crop-grid"></div><p class="empty-state" id="empty-state" hidden>No harvests match that search yet.</p></section>
+
+    <section class="process section" id="how-it-works"><div class="shell"><div class="section-heading centered"><p class="eyebrow">Simple by design</p><h2>From soil to <em>your table.</em></h2><p>One clear path from the people who grow your food to the people who enjoy it.</p></div><div class="process-grid"><article><span class="step-number">01</span><i class="fa-solid fa-location-dot"></i><h3>Find your harvest</h3><p>Browse real-time listings from verified farms near and far.</p></article><article><span class="step-number">02</span><i class="fa-solid fa-handshake"></i><h3>Meet your farmer</h3><p>Ask questions, compare transparent rates, and order with confidence.</p></article><article><span class="step-number">03</span><i class="fa-solid fa-seedling"></i><h3>Grow the good</h3><p>Receive fresh produce while your purchase supports a fairer system.</p></article></div></div></section>
+
+    <section class="rewards shell section" id="rewards"><div class="reward-copy"><p class="eyebrow light">A little thank you</p><h2>Good choices<br>come with <em>perks.</em></h2><p>Save on your first order, shipping, and more. Your wallet and local farms can both win.</p><button class="button button-yellow" type="button" data-action="copy" data-code="KISAN15">Copy first-order code <i class="fa-regular fa-copy"></i></button></div><div class="coupon-card"><span class="coupon-top">YOUR FIRST ORDER</span><strong>KISAN15</strong><span>15% cashback on 2+ quintal bookings</span><div class="coupon-tear"></div></div></section>
+
+    <section class="stories section" id="stories"><div class="shell"><div class="section-heading split-heading"><div><p class="eyebrow">From our community</p><h2>Real people.<br><em>Real difference.</em></h2></div><p class="heading-side">The best part of this marketplace is the people who make it feel like a community.</p></div><div class="story-grid"><blockquote><div class="stars">★★★★★</div><p>“I used to lose a quarter of my earnings to agents. Now I know exactly who is buying my wheat and payment arrives the next day.”</p><footer><span class="story-avatar">HS</span><span><strong>Harpreet Singh</strong><small>Wheat farmer · Punjab</small></span></footer></blockquote><blockquote><div class="stars">★★★★★</div><p>“The quality is better, the prices are clearer, and I can finally tell my restaurant guests exactly where their food came from.”</p><footer><span class="story-avatar orange">AK</span><span><strong>Ananya Kulkarni</strong><small>Restaurant owner · Mumbai</small></span></footer></blockquote></div></div></section>
+  </main>
+
+  <footer class="footer"><div class="shell footer-inner"><a class="brand" href="#top"><span class="brand-mark"><i class="fa-solid fa-wheat-awn"></i></span><span>Kisan<span>Direct</span></span></a><p>Better food. Better prices. Better together.</p><small>© 2026 KisanDirect</small></div></footer>
+
+  <div class="modal-overlay" id="modal" hidden><div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"><button class="modal-close" type="button" data-action="close-modal" aria-label="Close dialog"><i class="fa-solid fa-xmark"></i></button><p class="eyebrow">Join the movement</p><h2 id="modal-title">Let’s get you<br><em>connected.</em></h2><p class="modal-subtitle">Choose how you want to use KisanDirect.</p><div class="role-switch"><button class="role-button active" type="button" data-role="buyer"><i class="fa-solid fa-basket-shopping"></i><strong>I want to buy</strong><small>Find fresh produce</small></button><button class="role-button" type="button" data-role="farmer"><i class="fa-solid fa-tractor"></i><strong>I want to sell</strong><small>Reach more buyers</small></button></div><form id="signup-form"><label>Full name<input name="name" type="text" placeholder="Your name" required></label><label>Mobile number<input name="phone" type="tel" placeholder="+91 98765 43210" required></label><button class="button button-green full-width" type="submit">Create my account <i class="fa-solid fa-arrow-right"></i></button></form></div></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
